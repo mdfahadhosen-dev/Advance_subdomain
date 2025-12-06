@@ -11,8 +11,8 @@ SHODAN_API_KEY="HeV0WKEJd4AILxWW5QIEzf731jSXH824
 VT_API_KEY="2ae9db99a95e3a4d63c2e73051e6c61d9459489ec5566ba999926c2dcdbaa11a"
 
 # --- [2] DEVELOPER INFO ---
-DEV_NAME="Your Name"
-DEV_GITHUB="github.com/your-username"
+DEV_NAME="MD Fahad Hosen"
+DEV_GITHUB="https://github.com/mdfahadhosen-dev/Advance_subdomain.git"
 TOOL_VERSION="v6.0-Pro"
 
 # --- [3] SETTINGS ---
